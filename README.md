@@ -55,7 +55,7 @@ empty result is never mistaken for "no such property in Tennessee."
 npm install -g tn-property-search-mcp
 ```
 
-Requires Node >= 20. No API keys, no accounts, no credentials.
+Requires Node 22.12 or later. No API keys, no accounts, no credentials.
 
 Add to your MCP client config:
 
